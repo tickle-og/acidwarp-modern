@@ -1,0 +1,14 @@
+[package]
+name = "acidwarp-runtime-web"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+acidwarp-core = { path = "../acidwarp-core" }
+wasm-bindgen.workspace = true
+web-sys = { workspace = true, features = ["Window", "Document", "HtmlCanvasElement", "CanvasRenderingContext2d", "ImageData"] }
+js-sys.workspace = true

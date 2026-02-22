@@ -1,0 +1,17 @@
+[package]
+name = "acidwarp-runtime-desktop"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+sdl = ["dep:sdl2", "sdl2/bundled", "sdl2/static-link"]
+
+[dependencies]
+acidwarp-core = { path = "../acidwarp-core" }
+anyhow.workspace = true
+clap.workspace = true
+sdl2 = { version = "0.37", optional = true }
+ctrlc = "3.4"
+windows-sys = { version = "0.61", features = ["Win32_System_Console", "Win32_UI_Input_KeyboardAndMouse"] }
