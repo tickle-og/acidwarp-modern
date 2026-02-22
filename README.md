@@ -4,7 +4,7 @@ Modern clean-room reimplementation of Acid Warp, with a deterministic Rust core,
 
 ## Screenshots
 
-Screenshots stored in `docs/images` and rendered directly from the repository.
+Screenshots stored in `docs/images`.
 
 ![Title screen](docs/images/screen1.png)
 ![Warp effect](docs/images/screen2.png)
